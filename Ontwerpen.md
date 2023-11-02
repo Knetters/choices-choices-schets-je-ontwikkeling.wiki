@@ -3,6 +3,10 @@
 
 Aan het einde van mijn tijdlijn is te zien dat ik een huis gekocht heb. Dit is natuurlijk niet de werkelijkheid want dat duurt nog even maar het symboliseert wel de optie om een huis te kunnen kopen in de toekomst omdat ik hard aan het werk wil gaan. 
 
+In mijn spinnenweb grafiek is te zien dat ik me het meest kan vinden in het stukje lerend vermogen en het probleemoplossend vermogen. Dis is omdat ik zelf altijd best veel uitzoek doe naar de onderdelen waarmee ik werk. Ik vind het ook leuk om creatief te zijn en te denken in oplossingen als een opdrachtgever met een probleem komt. Daarnaast wil ik graag dat alles werkt en zoek ik oplossingen.
+
+Ik heb dit met Sanne besproken en die kon zich wel vinden in wat ik vertelde dus mij lijkt de grafiek bes accuraat.
+
 ## Tekening metafoor
 ![tekeningOntwikkeling](https://github.com/Knetters/choices-choices-schets-je-ontwikkeling/assets/60781257/5060fbd1-b398-48cc-9806-d5c16e602135)
 
