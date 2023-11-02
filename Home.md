@@ -1,3 +1,2 @@
 * Analyseren
 * Ontwerpen
-* Bespreken
