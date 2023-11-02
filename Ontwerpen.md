@@ -3,6 +3,12 @@
 
 Aan het einde van mijn tijdlijn is te zien dat ik een huis gekocht heb. Dit is natuurlijk niet de werkelijkheid want dat duurt nog even maar het symboliseert wel de optie om een huis te kunnen kopen in de toekomst omdat ik hard aan het werk wil gaan. 
 
+Ik wil graag ook op stage aankomend jaar. Ik hoop dat bij triple te doen alleen is dat proces nog een beetje onduidelijk.
+
+Samen met Sanne heb ik mijn tijdlijn besproken en we hebben vrijwel het zelfde. Ze vond mijn tekening van het huis wel heel ambitieus maar ik heb haar de gedachten er achter verteld en toen begreep ze het.
+
+
+## Spinnenweb grafiek
 In mijn spinnenweb grafiek is te zien dat ik me het meest kan vinden in het stukje lerend vermogen en het probleemoplossend vermogen. Dis is omdat ik zelf altijd best veel uitzoek doe naar de onderdelen waarmee ik werk. Ik vind het ook leuk om creatief te zijn en te denken in oplossingen als een opdrachtgever met een probleem komt. Daarnaast wil ik graag dat alles werkt en zoek ik oplossingen.
 
 Ik heb dit met Sanne besproken en die kon zich wel vinden in wat ik vertelde dus mij lijkt de grafiek bes accuraat.
