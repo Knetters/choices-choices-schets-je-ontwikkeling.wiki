@@ -13,7 +13,7 @@ In mijn spinnenweb grafiek is te zien dat ik me het meest kan vinden in het stuk
 
 Aan de andere kant vind ik het af en toe nog moeilijk om samen te werken en goed te comuniceren. Dit is vaak ook omdat ik het moeilijk vind om dit te bewijzen. Heel veel moet ik forceren voor bewijslast en ik zal graag willen dat dit automatich gaat.
 
-Ik heb dit met Sanne besproken en die kon zich wel vinden in wat ik vertelde dus mij lijkt de grafiek best accuraat.
+Ik heb dit met Sanne besproken en die kon zich wel vinden in wat ik vertelde dus mij lijkt de grafiek best accuraat. Ze gaf wel aan dat het samenwerken goed verliep en dat ze het gek vond dat ik daar niet mezelf wat hoger heb neergezet. Ik vertelde dus ook dat het voor mij meer om het stukje bewijslast ging en dat begreep ze.
 
 ## Tekening metafoor
 ![tekeningOntwikkeling](https://github.com/Knetters/choices-choices-schets-je-ontwikkeling/assets/60781257/5060fbd1-b398-48cc-9806-d5c16e602135)
