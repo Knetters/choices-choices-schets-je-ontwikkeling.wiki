@@ -11,6 +11,8 @@ Samen met Sanne heb ik mijn tijdlijn besproken en we hebben vrijwel het zelfde. 
 ## Spinnenweb grafiek
 In mijn spinnenweb grafiek is te zien dat ik me het meest kan vinden in het stukje lerend vermogen en het probleemoplossend vermogen. Dis is omdat ik zelf altijd best veel uitzoek doe naar de onderdelen waarmee ik werk. Ik vind het ook leuk om creatief te zijn en te denken in oplossingen als een opdrachtgever met een probleem komt. Daarnaast wil ik graag dat alles werkt en zoek ik oplossingen.
 
+Aan de andere kant vind ik het af en toe nog moeilijk om samen te werken en goed te comuniceren. Dit is vaak ook omdat ik het moeilijk vind om dit te bewijzen. Heel veel moet ik forceren voor bewijslast en ik zal graag willen dat dit automatich gaat.
+
 Ik heb dit met Sanne besproken en die kon zich wel vinden in wat ik vertelde dus mij lijkt de grafiek bes accuraat.
 
 ## Tekening metafoor
