@@ -1,1 +1,0 @@
-Samen met Sanne heb ik mijn tekeningen besproken. We hebben gekeken naar de voortgang en of het allemaal klopt. Daarna zijn we gaan kijken naar elkaars tekeningen met ieder een eigen metafoor. 
